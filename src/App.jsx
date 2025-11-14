@@ -163,6 +163,7 @@ function App() {
 
   useEffect(() => {
     calculateIngredients()
+    setFeedback([])
   }, [selectedBread, flourAmount])
 
   const calculateIngredients = () => {
